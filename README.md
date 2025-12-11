@@ -1,2 +1,2 @@
 # jobGIT
-premier dépôt GitHub utilisé pour tester les fonctionnalités de Git.
+#premier dépôt GitHub utilisé pour tester les fonctionnalités de Git.
